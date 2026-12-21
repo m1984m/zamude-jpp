@@ -22,6 +22,6 @@
   },
   "dependencies": {
     "jszip": "^3.10.1",
-    "maplibre-gl": "^5.23.0"
+    "maplibre-gl": "^5.24.2"
   }
 }
